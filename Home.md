@@ -3,7 +3,7 @@
 
 # 使用
 1. `Star`本项目。
-2. `Clone`或者`Download`本项目
+2. `Clone`或者`Download`本项目（不过我建议到Release页面下载）
 3. 将主题目录名改为`Mark`
 4. 将主题文件夹放入`/usr/themes/`
 5. 将主题目录下的`plugins`中的`Links`插件放入`/usr/themes`
