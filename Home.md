@@ -1,0 +1,104 @@
+# 你好
+欢迎来到Mark WIKI，主题的大部分问题都能通过我来解决。
+
+# 使用
+1. `Star`本项目。
+2. `Clone`或者`Download`本项目
+3. 将主题目录名改为`Mark`
+4. 将主题文件夹放入`/usr/themes/`
+5. 将主题目录下的`plugins`中的`Links`插件放入`/usr/themes`
+6. 启用主题和插件。
+7. 根据之后的文档来配置主题
+
+# 更新
+有两种方法：
+- 直接用新版本覆盖旧版本，途中不要禁用主题
+- 直接删除旧版本主题文件，然后将新版主题命名为`Mark`后放入`/usr/themes`，途中不要禁用主题
+
+#  配置
+> 一些可以通过设置标题来理解的设置，在这里不做解释
+
+## LOGO图标
+这里不是图片LOGO，而是使用`Font-awesome`或者`Bootstrap内置图标`的class名，给导航栏上的站点名称加上一个图标。
+class名请参考这些：[Font-Awesome](http://www.fontawesome.com.cn/icons-ui/) | [Glyphicons](https://v3.bootcss.com/components/#glyphicons)
+
+在其他地方也能这样调用这些图标。
+```
+<!-- example -->
+<i class="glyphicon glyphicon-star"></i>
+<i class="fa fa-heart"></i>
+```
+
+## 首页公告
+显示在文章列表之前的公告：
+![](https://ws4.sinaimg.cn/large/006Xmmmgly1g1e2c0qbk9j30yy0hykg7.jpg)
+
+## 默认头图
+填入图片url，这里显示在文章页面内顶部。
+通常头图是调用文章缩略图，但没有缩略图时会调用这里的，并不会显示在首页。
+
+## 自定义社交按钮
+按一下格式书写
+```
+<!-- 这里用到了之前讲到的图标 -->
+<li><a href="https://url.com"><i class="fa fa-github"></i></a></li>
+<li><a href="https://url.com"><i class="fa fa-github"></i></a></li>
+
+<!-- 不理解可以拆开来看 -->
+<li>
+  <a href="https://url.com">
+    <i class="fa fa-github"></i>
+  </a>
+</li>
+```
+
+## 自定义侧边栏
+> 不需要就不用填写
+这样书写，构造一个侧边栏面板
+```
+<div class="item aside">
+</div>
+```
+
+每个面板之间要用`<br />`隔开，所以在书写第一个面板前也要加上`<br />`。
+
+```
+<br />
+
+<div class="item aside">
+</div>
+
+<br />
+<div class="item aside">
+</div>
+```
+
+这样可以给面板加上一个标题。
+
+```
+<div class="item aside">
+  <h4><i class="fa fa-bookmark"></i> 便捷分类</h4>
+  <hr />
+  <!-- 内容 -->
+</div>
+```
+
+在面板内构造列表组。
+
+```
+<div class="item aside">
+  <h4><i class="fa fa-bookmark"></i> 便捷分类</h4>
+  <hr />
+  <ul class="list-group">
+    <li>第一项</li>
+    <li>第二项</li>
+  </ul>
+</div>
+```
+
+## Pjax
+pjax目前还在测试中，默认关闭，在设置中可以选择启用。
+pjax重载函数一般可以不用填写，如果你不了解的话。
+
+# 友情链接
+## 页内友链
