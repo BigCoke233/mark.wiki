@@ -108,3 +108,32 @@ pjax重载函数一般可以不用填写，如果你不了解的话。
 ## 全站友链
 将友情链接的分类改为`index`，自动输出在侧边栏。
 
+# 文章内置短代码
+## Scode
+这样，在文章内插入一个段代码框框。
+```
+[scode]我是普通的短代码框[/scode]
+[scode type="red"]我是红色的短代码框[/scode]
+[scode type="lblue"]我是蓝色的短代码框[/scode]
+[scode type="yellow"]我是黄色的短代码框[/scode]
+[scode type="green"]我是绿色的短代码框[/scode]
+```
+
+## Stext
+一些不重要却很长很长的内容，你可以使用stext.
+```
+[stext]我是不怎么重要却很长的内容[/stext]
+```
+这样会给这段内容框上一个容器，让这段文本最多只能显示150px的高度，若要显示更多，需要手动拖动右侧的滚动条。
+
+## Font
+font是为了方便文字排版而出现的，他能做到Typecho自带的markdown语法做不到的事
+```
+[font color="red"]我是一段红色的文本[/font]
+[font bg="red"]我是一段背景色为红色的文本[/font]
+[font size="30px"]我是一段30px大小的文本[/font]
+[font style="color:red;background:yellow"]我是一段具有style特性的文本，style内使用的是css代码[/font]
+```
+
+## 计划
+添加`面板`和`嵌入块`作为新的短代码加入到主题中
