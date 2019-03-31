@@ -154,3 +154,47 @@ font是为了方便文字排版而出现的，他能做到Typecho自带的markdo
 
 ## Well
 使用`[well]`来构建一个嵌入块。
+
+```
+[well]嵌入内容[/well]
+```
+
+## Button
+你可以使用`[btn]`在文章中插入按钮。
+```
+[btn url="跳转链接" type="类型" ico="图标"]我是一个按钮[/btn]
+```
+- 其中`url`填写的是按钮跳转的链接，会在新窗口打开。
+- `type`的参数有一下内容：
+    - default
+    - primary
+    - success
+    - info
+    - warning
+    - danger
+- `ico`中填写的是图标的class名，前面提到过，参考`Font-awesome`和`Glyphicons`。
+
+### 按钮拓展
+> 这里拓展的是按钮`type`中的参数。
+首先第一位必须写类型名（`default` `primary` `success` `info` `warning` `danger`），然后打上空格，任意书写一下内容：
+- 尺寸（分别是：大、小、超小）
+    - btn-lg
+    - btn-sm
+    - btn-xs
+- 激活（让按钮呈现出被按下的样子）
+    - active
+- 禁用（让按钮无法被点击）
+    - disabled
+
+这些参数都可以被写进`type`里，不过需要用空格隔开。
+
+
+## 列表组
+用`[lg]`和markdown语法书写列表组。
+```
+[lg]
+- 列表项
+- 列表项
+- 列表项
+[/lg]
+```
