@@ -34,10 +34,14 @@ class名请参考这些：[Font-Awesome](http://www.fontawesome.com.cn/icons-ui/
 ![](https://ws4.sinaimg.cn/large/006Xmmmgly1g1e2c0qbk9j30yy0hykg7.jpg)
 
 ## 默认头图
+> 此设置已在`2.1.5`版本中被删除，不填写缩略图则不显示缩略图。
+
 填入图片url，这里显示在文章页面内顶部。
 通常头图是调用文章缩略图，但没有缩略图时会调用这里的，并不会显示在首页。
 
 ## 自定义社交按钮
+> 在未来的`2.2.0`中，你将可以使用更加方便的方式来书写社交按钮
+
 按一下格式书写
 ```
 <!-- 这里用到了之前讲到的图标 -->
@@ -53,7 +57,9 @@ class名请参考这些：[Font-Awesome](http://www.fontawesome.com.cn/icons-ui/
 ```
 
 ## 自定义侧边栏
+
 > 不需要就不用填写
+
 这样书写，构造一个侧边栏面板
 ```
 <div class="item aside">
@@ -101,6 +107,8 @@ pjax目前还在测试中，默认关闭，在设置中可以选择启用。
 pjax重载函数一般可以不用填写，如果你不了解的话。
 
 # 友情链接
+> 预计在未来版本中，将可以在文章或其他页面内用特定的语法书写友链。
+
 ## 页内友链
 1. 开启`Links`插件后，进入`后台->管理->友情链接`，添加友链。
 2. 创建一个独立页面，页面模板选择`友情链接`
@@ -134,6 +142,15 @@ font是为了方便文字排版而出现的，他能做到Typecho自带的markdo
 [font size="30px"]我是一段30px大小的文本[/font]
 [font style="color:red;background:yellow"]我是一段具有style特性的文本，style内使用的是css代码[/font]
 ```
+> 注：font的这些属性并不能写在同一个`[font]`中。
 
-## 计划
-添加`面板`和`嵌入块`作为新的短代码加入到主题中
+## Panel
+你可使用`[panel]`来构建一个面板。
+
+```
+[panel]面板内容[/panel]
+[panel title="标题"]我是有标题的面板[/panel]
+```
+
+## Well
+使用`[well]`来构建一个嵌入块。
